@@ -1,5 +1,5 @@
 """
-全部学校爬取
+研究生院校信息爬取
 """
 from bs4 import BeautifulSoup
 import requests
