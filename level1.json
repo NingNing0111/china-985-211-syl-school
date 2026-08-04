@@ -1,0 +1,2522 @@
+[
+  {
+    "id": 1,
+    "name": "北京大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 2,
+    "name": "清华大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 3,
+    "name": "中国科学院大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 4,
+    "name": "上海交通大学",
+    "province": "上海",
+    "city": "上海",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 5,
+    "name": "复旦大学",
+    "province": "上海",
+    "city": "上海",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 6,
+    "name": "浙江大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 7,
+    "name": "中国科学技术大学",
+    "province": "安徽",
+    "city": "合肥",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 8,
+    "name": "中国人民大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 9,
+    "name": "南京大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 10,
+    "name": "北京航空航天大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 11,
+    "name": "同济大学",
+    "province": "上海",
+    "city": "上海",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 12,
+    "name": "南开大学",
+    "province": "天津",
+    "city": "天津",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 13,
+    "name": "北京师范大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 14,
+    "name": "中山大学",
+    "province": "广东",
+    "city": "广州",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 15,
+    "name": "华中科技大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 16,
+    "name": "北京理工大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 17,
+    "name": "西安交通大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 18,
+    "name": "武汉大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 19,
+    "name": "华东师范大学",
+    "province": "上海",
+    "city": "上海",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 20,
+    "name": "东南大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 21,
+    "name": "电子科技大学",
+    "province": "四川",
+    "city": "成都",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 22,
+    "name": "厦门大学",
+    "province": "福建",
+    "city": "厦门",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 23,
+    "name": "国防科技大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 24,
+    "name": "哈尔滨工业大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 25,
+    "name": "华南理工大学",
+    "province": "广东",
+    "city": "广州",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 26,
+    "name": "天津大学",
+    "province": "天津",
+    "city": "天津",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 27,
+    "name": "中南大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 28,
+    "name": "四川大学",
+    "province": "四川",
+    "city": "成都",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 29,
+    "name": "西北工业大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 30,
+    "name": "重庆大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 31,
+    "name": "山东大学",
+    "province": "山东",
+    "city": "济南",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 32,
+    "name": "上海科技大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 33,
+    "name": "湖南大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 34,
+    "name": "大连理工大学",
+    "province": "辽宁",
+    "city": "大连",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 35,
+    "name": "吉林大学",
+    "province": "吉林",
+    "city": "长春",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 36,
+    "name": "东北大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 37,
+    "name": "中国农业大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 38,
+    "name": "中国海洋大学",
+    "province": "山东",
+    "city": "青岛",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 39,
+    "name": "兰州大学",
+    "province": "甘肃",
+    "city": "兰州",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 40,
+    "name": "中央民族大学",
+    "province": "北京",
+    "city": "北京",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 41,
+    "name": "西北农林科技大学",
+    "province": "陕西",
+    "city": "咸阳",
+    "985": true,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 42,
+    "name": "上海财经大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 43,
+    "name": "中央财经大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 44,
+    "name": "对外经济贸易大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 45,
+    "name": "北京外国语大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 46,
+    "name": "北京邮电大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 47,
+    "name": "中国政法大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 48,
+    "name": "中国社会科学院大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 49,
+    "name": "上海外国语大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 50,
+    "name": "西安电子科技大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 51,
+    "name": "北京交通大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 52,
+    "name": "西南财经大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 53,
+    "name": "华东理工大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 54,
+    "name": "上海大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 55,
+    "name": "北京科技大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 56,
+    "name": "暨南大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 57,
+    "name": "南京航空航天大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 58,
+    "name": "天津医科大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 59,
+    "name": "南京理工大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 60,
+    "name": "北京工业大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 61,
+    "name": "苏州大学",
+    "province": "江苏",
+    "city": "苏州",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 62,
+    "name": "中国传媒大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 63,
+    "name": "中南财经政法大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 64,
+    "name": "武汉理工大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 65,
+    "name": "华中师范大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 66,
+    "name": "华南师范大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 67,
+    "name": "西南交通大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 68,
+    "name": "东华大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 69,
+    "name": "西南大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 70,
+    "name": "河海大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 71,
+    "name": "南京师范大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 72,
+    "name": "空军军医大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 73,
+    "name": "福州大学",
+    "province": "福建",
+    "city": "福州",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 74,
+    "name": "北京化工大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 75,
+    "name": "江南大学",
+    "province": "江苏",
+    "city": "无锡",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 76,
+    "name": "合肥工业大学",
+    "province": "安徽",
+    "city": "合肥",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 77,
+    "name": "中国地质大学（武汉）",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 78,
+    "name": "哈尔滨工程大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 79,
+    "name": "安徽大学",
+    "province": "安徽",
+    "city": "合肥",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 80,
+    "name": "湖南师范大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 81,
+    "name": "西北大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 82,
+    "name": "中国药科大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 83,
+    "name": "南昌大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 84,
+    "name": "郑州大学",
+    "province": "河南",
+    "city": "郑州",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 85,
+    "name": "河北工业大学",
+    "province": "河北",
+    "city": "天津",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 86,
+    "name": "长安大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 87,
+    "name": "中国地质大学（北京）",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 88,
+    "name": "中国石油大学（北京）",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 89,
+    "name": "云南大学",
+    "province": "云南",
+    "city": "昆明",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 90,
+    "name": "北京林业大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 91,
+    "name": "中国矿业大学（北京）",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 92,
+    "name": "中国矿业大学",
+    "province": "江苏",
+    "city": "徐州",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 93,
+    "name": "中国石油大学（华东）",
+    "province": "山东",
+    "city": "青岛",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 94,
+    "name": "北京中医药大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 95,
+    "name": "大连海事大学",
+    "province": "辽宁",
+    "city": "大连",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 96,
+    "name": "太原理工大学",
+    "province": "山西",
+    "city": "太原",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 97,
+    "name": "东北师范大学",
+    "province": "吉林",
+    "city": "长春",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 98,
+    "name": "辽宁大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 99,
+    "name": "南京农业大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 100,
+    "name": "华中农业大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 101,
+    "name": "广西大学",
+    "province": "广西",
+    "city": "南宁",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 102,
+    "name": "贵州大学",
+    "province": "贵州",
+    "city": "贵阳",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 103,
+    "name": "海南大学",
+    "province": "海南",
+    "city": "海口",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 104,
+    "name": "北京体育大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 105,
+    "name": "内蒙古大学",
+    "province": "内蒙古",
+    "city": "呼和浩特",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 106,
+    "name": "四川农业大学",
+    "province": "四川",
+    "city": "雅安",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 107,
+    "name": "东北林业大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 108,
+    "name": "东北农业大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 109,
+    "name": "延边大学",
+    "province": "吉林",
+    "city": "延边",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 110,
+    "name": "宁夏大学",
+    "province": "宁夏",
+    "city": "银川",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 111,
+    "name": "青海大学",
+    "province": "青海",
+    "city": "西宁",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 112,
+    "name": "新疆大学",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 113,
+    "name": "石河子大学",
+    "province": "新疆",
+    "city": "石河子",
+    "985": false,
+    "211": true,
+    "double_first_class": true
+  },
+  {
+    "id": 114,
+    "name": "南京邮电大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 115,
+    "name": "首都师范大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 116,
+    "name": "南京医科大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 117,
+    "name": "中国人民公安大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 118,
+    "name": "广州医科大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 119,
+    "name": "南京信息工程大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 120,
+    "name": "宁波大学",
+    "province": "浙江",
+    "city": "宁波",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 121,
+    "name": "广州中医药大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 122,
+    "name": "南京中医药大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 123,
+    "name": "成都理工大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 124,
+    "name": "天津工业大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 125,
+    "name": "上海海洋大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 126,
+    "name": "南京林业大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 127,
+    "name": "华南农业大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 128,
+    "name": "河南大学",
+    "province": "河南",
+    "city": "开封",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 129,
+    "name": "天津中医药大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 130,
+    "name": "西南石油大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 131,
+    "name": "山西大学",
+    "province": "山西",
+    "city": "太原",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 132,
+    "name": "成都中医药大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 133,
+    "name": "湘潭大学",
+    "province": "湖南",
+    "city": "湘潭",
+    "985": false,
+    "211": false,
+    "double_first_class": true
+  },
+  {
+    "id": 134,
+    "name": "首都医科大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 135,
+    "name": "深圳大学",
+    "province": "广东",
+    "city": "深圳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 136,
+    "name": "华东政法大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 137,
+    "name": "南方医科大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 138,
+    "name": "西南政法大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 139,
+    "name": "天津财经大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 140,
+    "name": "重庆医科大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 141,
+    "name": "杭州电子科技大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 142,
+    "name": "首都经济贸易大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 143,
+    "name": "山西医科大学",
+    "province": "山西",
+    "city": "太原",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 144,
+    "name": "东北财经大学",
+    "province": "辽宁",
+    "city": "大连",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 145,
+    "name": "西北政法大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 146,
+    "name": "中国医科大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 147,
+    "name": "上海理工大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 148,
+    "name": "上海对外经贸大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 149,
+    "name": "南京审计大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 150,
+    "name": "广州大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 151,
+    "name": "重庆邮电大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 152,
+    "name": "福建师范大学",
+    "province": "福建",
+    "city": "福州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 153,
+    "name": "广东外语外贸大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 154,
+    "name": "河北医科大学",
+    "province": "河北",
+    "city": "石家庄",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 155,
+    "name": "大连医科大学",
+    "province": "辽宁",
+    "city": "大连",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 156,
+    "name": "广东工业大学",
+    "province": "广东",
+    "city": "广州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 157,
+    "name": "浙江理工大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 158,
+    "name": "南京财经大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 159,
+    "name": "浙江财经大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 160,
+    "name": "浙江工业大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 161,
+    "name": "江西财经大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 162,
+    "name": "广西医科大学",
+    "province": "广西",
+    "city": "南宁",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 163,
+    "name": "昆明医科大学",
+    "province": "云南",
+    "city": "昆明",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 164,
+    "name": "北京语言大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 165,
+    "name": "北方工业大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 166,
+    "name": "哈尔滨医科大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 167,
+    "name": "上海电力大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 168,
+    "name": "上海海事大学",
+    "province": "上海",
+    "city": "上海",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 169,
+    "name": "江苏大学",
+    "province": "江苏",
+    "city": "镇江",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 170,
+    "name": "南京工业大学",
+    "province": "江苏",
+    "city": "南京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 171,
+    "name": "武汉科技大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 172,
+    "name": "汕头大学",
+    "province": "广东",
+    "city": "汕头",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 173,
+    "name": "燕山大学",
+    "province": "河北",
+    "city": "秦皇岛",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 174,
+    "name": "西安外国语大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 175,
+    "name": "北京工商大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 176,
+    "name": "湖北大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 177,
+    "name": "扬州大学",
+    "province": "江苏",
+    "city": "扬州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 178,
+    "name": "浙江师范大学",
+    "province": "浙江",
+    "city": "金华",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 179,
+    "name": "福建医科大学",
+    "province": "福建",
+    "city": "福州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 180,
+    "name": "中南民族大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 181,
+    "name": "北京建筑大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 182,
+    "name": "重庆交通大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 183,
+    "name": "徐州医科大学",
+    "province": "江苏",
+    "city": "徐州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 184,
+    "name": "青岛大学",
+    "province": "山东",
+    "city": "青岛",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 185,
+    "name": "山东师范大学",
+    "province": "山东",
+    "city": "济南",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 186,
+    "name": "天津师范大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 187,
+    "name": "华侨大学",
+    "province": "福建",
+    "city": "泉州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 188,
+    "name": "大连外国语大学",
+    "province": "辽宁",
+    "city": "大连",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 189,
+    "name": "武汉工程大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 190,
+    "name": "华东交通大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 191,
+    "name": "北京信息科技大学",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 192,
+    "name": "北京第二外国语学院",
+    "province": "北京",
+    "city": "北京",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 193,
+    "name": "新疆医科大学",
+    "province": "新疆",
+    "city": "乌鲁木齐",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 194,
+    "name": "广西中医药大学",
+    "province": "广西",
+    "city": "南宁",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 195,
+    "name": "浙江中医药大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 196,
+    "name": "中国民航大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 197,
+    "name": "长沙理工大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 198,
+    "name": "沈阳药科大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 199,
+    "name": "昆明理工大学",
+    "province": "云南",
+    "city": "昆明",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 200,
+    "name": "西安理工大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 201,
+    "name": "江西师范大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 202,
+    "name": "西安建筑科技大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 203,
+    "name": "江苏科技大学",
+    "province": "江苏",
+    "city": "镇江",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 204,
+    "name": "湖北工业大学",
+    "province": "湖北",
+    "city": "武汉",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 205,
+    "name": "四川师范大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 206,
+    "name": "西安科技大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 207,
+    "name": "山东科技大学",
+    "province": "山东",
+    "city": "青岛",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 208,
+    "name": "山东财经大学",
+    "province": "山东",
+    "city": "济南",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 209,
+    "name": "济南大学",
+    "province": "山东",
+    "city": "济南",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 210,
+    "name": "东北电力大学",
+    "province": "吉林",
+    "city": "吉林",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 211,
+    "name": "天津科技大学",
+    "province": "天津",
+    "city": "天津",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 212,
+    "name": "长春理工大学",
+    "province": "吉林",
+    "city": "长春",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 213,
+    "name": "哈尔滨理工大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 214,
+    "name": "西安工业大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 215,
+    "name": "西交利物浦大学",
+    "province": "江苏",
+    "city": "苏州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 216,
+    "name": "中国计量大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 217,
+    "name": "杭州师范大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 218,
+    "name": "三峡大学",
+    "province": "湖北",
+    "city": "宜昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 219,
+    "name": "青岛科技大学",
+    "province": "山东",
+    "city": "青岛",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 220,
+    "name": "中北大学",
+    "province": "山西",
+    "city": "太原",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 221,
+    "name": "陕西科技大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 222,
+    "name": "江西理工大学",
+    "province": "江西",
+    "city": "赣州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 223,
+    "name": "石家庄铁道大学",
+    "province": "河北",
+    "city": "石家庄",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 224,
+    "name": "福建农林大学",
+    "province": "福建",
+    "city": "福州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 225,
+    "name": "黑龙江大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 226,
+    "name": "南通大学",
+    "province": "江苏",
+    "city": "南通",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 227,
+    "name": "沈阳工业大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 228,
+    "name": "宁夏医科大学",
+    "province": "宁夏",
+    "city": "银川",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 229,
+    "name": "沈阳建筑大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 230,
+    "name": "沈阳航空航天大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 231,
+    "name": "湖南科技大学",
+    "province": "湖南",
+    "city": "湘潭",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 232,
+    "name": "桂林电子科技大学",
+    "province": "广西",
+    "city": "桂林",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 233,
+    "name": "辽宁工程技术大学",
+    "province": "辽宁",
+    "city": "阜新",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 234,
+    "name": "重庆师范大学",
+    "province": "重庆",
+    "city": "重庆",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 235,
+    "name": "长江大学",
+    "province": "湖北",
+    "city": "荆州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 236,
+    "name": "海南师范大学",
+    "province": "海南",
+    "city": "海口",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 237,
+    "name": "西南科技大学",
+    "province": "四川",
+    "city": "绵阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 238,
+    "name": "中南林业科技大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 239,
+    "name": "浙江农林大学",
+    "province": "浙江",
+    "city": "杭州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 240,
+    "name": "安徽工业大学",
+    "province": "安徽",
+    "city": "马鞍山",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 241,
+    "name": "南华大学",
+    "province": "湖南",
+    "city": "衡阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 242,
+    "name": "兰州交通大学",
+    "province": "甘肃",
+    "city": "兰州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 243,
+    "name": "安徽师范大学",
+    "province": "安徽",
+    "city": "芜湖",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 244,
+    "name": "东华理工大学",
+    "province": "江西",
+    "city": "抚州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 245,
+    "name": "成都信息工程大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 246,
+    "name": "西南民族大学",
+    "province": "四川",
+    "city": "成都",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 247,
+    "name": "河北师范大学",
+    "province": "河北",
+    "city": "石家庄",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 248,
+    "name": "西北师范大学",
+    "province": "甘肃",
+    "city": "兰州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 249,
+    "name": "河南师范大学",
+    "province": "河南",
+    "city": "新乡",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 250,
+    "name": "华北理工大学",
+    "province": "河北",
+    "city": "唐山",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 251,
+    "name": "中国人民警察大学",
+    "province": "河北",
+    "city": "廊坊",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 252,
+    "name": "湖南中医药大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 253,
+    "name": "黑龙江中医药大学",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 254,
+    "name": "河南科技大学",
+    "province": "河南",
+    "city": "洛阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 255,
+    "name": "江西中医药大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 256,
+    "name": "华北水利水电大学",
+    "province": "河南",
+    "city": "郑州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 257,
+    "name": "大连交通大学",
+    "province": "辽宁",
+    "city": "大连",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 258,
+    "name": "西安石油大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 259,
+    "name": "湖南农业大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 260,
+    "name": "湖南工业大学",
+    "province": "湖南",
+    "city": "株洲",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 261,
+    "name": "湖南工商大学",
+    "province": "湖南",
+    "city": "长沙",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 262,
+    "name": "辽宁科技大学",
+    "province": "辽宁",
+    "city": "鞍山",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 263,
+    "name": "长春中医药大学",
+    "province": "吉林",
+    "city": "长春",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 264,
+    "name": "兰州理工大学",
+    "province": "甘肃",
+    "city": "兰州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 265,
+    "name": "东北石油大学",
+    "province": "黑龙江",
+    "city": "大庆",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 266,
+    "name": "南昌航空大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 267,
+    "name": "常州大学",
+    "province": "江苏",
+    "city": "常州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 268,
+    "name": "曲阜师范大学",
+    "province": "山东",
+    "city": "济宁",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 269,
+    "name": "河南财经政法大学",
+    "province": "河南",
+    "city": "郑州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 270,
+    "name": "西安财经大学",
+    "province": "陕西",
+    "city": "西安",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 271,
+    "name": "桂林理工大学",
+    "province": "广西",
+    "city": "桂林",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 272,
+    "name": "安徽理工大学",
+    "province": "安徽",
+    "city": "淮南",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 273,
+    "name": "齐鲁工业大学",
+    "province": "山东",
+    "city": "济南",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 274,
+    "name": "沈阳农业大学",
+    "province": "辽宁",
+    "city": "沈阳",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 275,
+    "name": "郑州轻工业大学",
+    "province": "河南",
+    "city": "郑州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 276,
+    "name": "吉首大学",
+    "province": "湖南",
+    "city": "湘西",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 277,
+    "name": "江西农业大学",
+    "province": "江西",
+    "city": "南昌",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 278,
+    "name": "青岛农业大学",
+    "province": "山东",
+    "city": "青岛",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 279,
+    "name": "西北民族大学",
+    "province": "甘肃",
+    "city": "兰州",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  },
+  {
+    "id": 280,
+    "name": "北方民族大学",
+    "province": "宁夏",
+    "city": "银川",
+    "985": false,
+    "211": false,
+    "double_first_class": false
+  }
+]
